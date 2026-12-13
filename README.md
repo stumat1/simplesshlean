@@ -79,8 +79,11 @@ src/SimpleSshLean.Core/   host store (versioned JSON, atomic writes), Credential
                           target validation, askpass contract, simplessh import
 src/sshl/                 console helper: launcher + askpass
 src/SimpleSshLean/        WinForms host list and editor, Windows Terminal launch
-tests/                    xUnit tests
+tests/                    xUnit v3 tests
 ```
+
+The tests run on Microsoft Testing Platform. `global.json` switches `dotnet test` to
+that mode, which xUnit v3 needs on the .NET 10 SDK.
 
 ## Data
 
